@@ -1,0 +1,49 @@
+# Build artifacts
+dist/
+dist-*
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+*.p_o
+*.p_hi
+*.dylib
+*.so
+*.a
+*.exe
+*.dll
+
+# GHC
+.ghc/
+.ghc-env/
+
+# Cabal
+cabal.project.local
+cabal.project.local~
+*.cabal~
+.cabal-sandbox/
+cabal.sandbox.config
+
+# Stack
+.stack-work/
+*.stack-work/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# Test results
+*.tix
+*.mix
+
+# Coverage
+.hpc/
